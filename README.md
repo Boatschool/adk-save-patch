@@ -6,7 +6,7 @@ Fix for Google ADK Visual Builder save bug ([Issue #3666](https://github.com/goo
 
 The Google ADK Visual Builder has a critical bug where clicking "Save" does not persist changes. Sub-agent modifications, renaming, and configuration changes are lost after saving, even though POST requests return 200 OK status.
 
-**Affected versions:** google-adk 1.16.0 - 1.18.x
+**Affected versions:** google-adk 1.16.0 - 1.21.x (and likely future versions until Google fixes Issue #3666)
 
 ## Installation
 
@@ -82,7 +82,9 @@ if not tmp:
 
 | adk-save-patch | google-adk | Python |
 |----------------|------------|--------|
-| 0.1.x | 1.16.0 - 1.18.x | 3.11+ |
+| 0.1.x | 1.16.0 - 1.21.x | 3.11+ |
+
+> **Note:** The bug remains unfixed as of google-adk 1.21.0 (December 2024). This patch will continue to work until Google merges a fix for [Issue #3666](https://github.com/google/adk-python/issues/3666).
 
 ## Development
 
